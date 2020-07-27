@@ -1,4 +1,4 @@
-# beta0.9.6.3-j
+## beta0.9.6.3-j
 * increased skill factor for 10 songs by 0.25
 * reduced time for 3 boots by 1
 * reduced time for 3 boss keys by 0.5

@@ -45,3 +45,58 @@
 * reduced time for both rusty switches in spirit by 2, reduced it's ms time by 5, reduced it's hover synergy by 1 and made it a subtype
 * reduced time for desert colussus hp by 0.25, reduced it's ms time by 5, added synergies map: 3, compass: 1, bosskey: 3 (all subtypes)
 * 7 different bottled contents: added synergies map: 3, compass: 3 (subtypes)
+
+## v10.0
+* 1 skulltula from each adult dungeon: reduced songs5 synergy 0.5
+* 1 unused small key in each adult dungeon: reduced songs5 synergy by 0.5
+* 3 shields: added gtg synergy of 1.5 (type), added songs5 synergy of 0.75 (subtype)
+* 3 shields and 3 boots: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* 3 shields and 3 tunics: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* 3 swords and 3 shields: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* 3 swords, tunics, boots and shields: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* 4 unused keys in forest temple: reduced songs5 synergy by 0.25
+* 8 hearts: added skulls synergy of 0.75 (subtype)
+* 9 hearts: corrected a typo in the skill factor (no actual change to the time), added skulls synergy of 1 (subtype)
+* all 3 skulltulas in bottom of the well: reduced time by 0.5 (timey - 1, skill + 0.5)
+* all 5 skulltulas in forest temple: reduced songs5 synergy by 0.25
+* all 5 skulltulas in spirit temple: reduced songs5 synergy by 0.25
+* beat the fire temple: increased songs5 synergy by 0.75
+* beat the forest temple: reduced songs5 synergy by 0.25
+* beat the spirit temple: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* blue gauntlets: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* both hps in death mountain crater: reduced songs5 synergy by 0.25
+* defeat 4 different iron knuckles: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* defeat amy: reduced songs5 synergy by 0.25
+* defeat meg: reduced songs5 synergy by 0.25, increased skulls synergy by 0.75
+* defeat nabooru knuckle: removed gtg synergy, reduced songs5 synergy by 0.25
+* defeat phantom ganon: reduced songs5 synergy by 0.25
+* defeat twinrova: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* fairy bow: reduced songs5 synergy by 0.25
+* fire medallion: reduced songs5 synergy by 0.5
+* forest medallion: reduced songs5 synergy by 0.25
+* forest temple boss key: reduced songs5 synergy by 0.25
+* get to the end of spirit trial: increased gtg synergy by 0.5
+* map and compass in forest temple: reduced songs5 synergy by 0.25
+* map and compass in spirit temple: added gtg synergy of 1 (type), reduced songs5 synergy by 0.25
+* mirror shield: reduced songs5 synergy by 0.25, increased gtg synergy by 0.5
+* obtain all 5 small keys in forest temple: reduced songs5 synergy by 0.25
+* quiver (50): added gtg synergy of 1 (type)
+* requiem of spirit: reduced songs5 synergy by 0.25
+* silver gauntlets: reduced songs5 synergy by 0.25
+* water temple boss key: added gtg synergy of 1 (type)
+* clear 4 silver rupee rooms: added skulls synergy of 1 (subtype)
+* clear 8 silver rupee rooms: added synergies, songs5 0.75, hearts3 1, hearts4 0.25, skulls 2.25 (all subtypes). Removed childchu synergy
+* clear 10 silver rupee rooms: added synergies, songs5 0.75, hearts3 1, hearts4 0.25, skulls 3.5 (all subtypes). Removed childchu synergy
+* open 3 gold rupee chests: added songs5 synergy of 1 (subtype). Removed childchu synergy
+* open 5 gold rupee chests: increased gtg synergy by 1, added synergies, sonsg5 1, hearts4 0.25, skulls 0.25 (all subtypes). Removed childchu synergy
+* open all 6 gold rupee chests: increased gtg synergy by 1, added synergies, sonsg5 2.25, hearts3 0.25, hearts4 1.25, skulls 2 (all subtypes). Removed childchu synergy
+* open 2 boss key doors: added synergies, songs5 1.25, hearts3 2.25, hearts4 0.25 (all subtypes)
+* open 3 boss key doors: added synergies, songs5 1.25, hearts3 3.25, hearts4 1.25 (all subtypes)
+* both rusty switches in spirit temple: increased songs5 synergy by 0.75
+* desert colossus hp: added synergies, songs5 0.75, hearts3 0.75, hearts4 0.5, skulls 0.75 (all subtypes)
+* 20 different skulltulas: added synergies, childreset 0.5, child2 0.5 (all subtypes)
+* 30 different skulltulas: added synergies, childreset 1.25, child2 1.0 (all subtypes)
+* 7 different bottled contents: added synergies, hearts3 1, skulls 0.75 (all subtypes)
+* open 50 rupee chest in wasteland: added songs10 synergy of -3.5 (subtype)
+* Added a new synergy "botwrupee" to give anti-synergy when a trip to botw for the silver rupee room or gold rupee chest is required in a row that also needs cojiro rba.  Gave it synfilter min 1
+* Gave synfilter min 1 to ganonchu

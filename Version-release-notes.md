@@ -1,3 +1,97 @@
+## v10.2 (2022-07-14)
+
+### Removed goals:
+* Goal *Both HPs in Lost Woods* was removed
+
+### Renamed goals:
+* Goal *All 4 Adult Skulltulas in Zora's Domain Area* was renamed to *All 4 Adult Zora's Domain area Skulltulas*
+* Goal *All 4 Child Skulltulas in Zora's Domain Area* was renamed to *All 4 Child Zora's Domain area Skulltulas*
+
+### Changed goals:
+
+**Zora Tunic**
+* Changed rowtype **ms** from **100** to **4**
+                                              
+**3 Songs**                                   
+* Changed **time** from **4** to **3.75**     
+                                              
+**4 Songs**                                   
+* Changed **time** from **4** to **3.75**     
+                                              
+**Blue Potion**                               
+* Changed **time** from **4** to **3.75**     
+
+**15 Different Skulltulas**
+* Changed rowtype **ms** from **2** to **1.5**
+
+**Forest Medallion**
+* Added subtype **texttransfer** with value **3.75**
+
+**Water Medallion**
+* Added subtype **texttransfer** with value **4.5**
+
+**20 Different Skulltulas**
+* Changed rowtype **ms** from **3** to **2**
+
+**Open 2 Boss Key Doors**
+* Added type **fire** with value **0.5**
+* Added type **water** with value **2**
+
+**Open the Final Door of Forest Trial**
+* Added subtype **poachers** with value **1**
+
+**Light Arrows**
+* Added subtype **chuczl** with value **2**
+* Added subtype **texttransfer** with value **4.25**
+
+**Saria's Song**
+* Added type **texttransfer** with value **4.5**
+
+**Spirit Temple Boss Key**
+* Added subtype **texttransfer** with value **4.5**
+
+**Goron Bracelet**
+* Added type **texttransfer** with value **4.5**
+
+**Defeat Meg (Purple Poe)**
+* Changed **name** from **Defeat Meg (purple Poe)** to **Defeat Meg (Purple Poe)**
+
+**Clear 8 Silver Rupee Rooms**
+* Changed type **aganon** from **2** to **2.5**
+
+**Open 3 Boss Key Doors**
+* Added type **fire** with value **0.5**
+* Added type **forest** with value **3**
+* Added type **meg** with value **1**
+* Added type **water** with value **2**
+
+**Two Fairy Spells**
+* Changed **time** from **15.25** to **15.75**
+* Changed type **selfsynergy** from **-0.5** to **0**
+
+**Green Gauntlets**
+* Added type **texttransfer** with value **3**
+
+**1 Unused Small Key in each Adult Dungeon**
+* Changed **time** from **16** to **14.25**
+
+**30 Different Skulltulas**
+* Changed rowtype **ms** from **6** to **4**
+
+**All 3 Elemental Arrows**
+* Changed **time** from **16.25** to **16.75**
+* Changed type **selfsynergy** from **-0.5** to **0**
+* Added subtype **texttransfer** with value **2.75**
+
+**Clear 10 Silver Rupee Rooms**
+* Changed type **aganon** from **2** to **3**
+
+**1 Skulltula from each Adult Dungeon**
+* Changed **time** from **17.75** to **16**
+
+**3 Swords, Tunics, Boots, and Shields**
+* Changed type **fountain** from **1.5** to **2**
+
 ## v10.1 (2020-09-29)
 * Added "no duping" to 7 hearts
 * Added "different" to 6 keys in Gerudo Training Grounds 

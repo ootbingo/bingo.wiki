@@ -1,13 +1,13 @@
 ## v10.2 (2022-07-14)
 
-### Removed goals:
+### Removed goals
 * Goal *Both HPs in Lost Woods* was removed
 
-### Renamed goals:
+### Renamed goals
 * Goal *All 4 Adult Skulltulas in Zora's Domain Area* was renamed to *All 4 Adult Zora's Domain area Skulltulas*
 * Goal *All 4 Child Skulltulas in Zora's Domain Area* was renamed to *All 4 Child Zora's Domain area Skulltulas*
 
-### Changed goals:
+### Changed goals
 
 **Zora Tunic**
 * Changed rowtype **ms** from **100** to **4**

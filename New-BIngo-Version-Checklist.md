@@ -52,3 +52,8 @@
 * Announce the new version in #bingo, bingbros #announcement and possibly in ongoing Bingo tournament servers.
 * Update the #resources posts with new sheets and versions
 * Update the pinned resources post in #bingo
+
+### Update bingo variations
+* Exploration bingo
+* Beginner bingo
+* 4x4 bingo

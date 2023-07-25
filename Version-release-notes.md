@@ -9,7 +9,7 @@
 * Goal *Open Forest Temple Boss Door* was added
 * Goal *Obtain 12 Different Heart Pieces* was added
 
-### Synfilters
+### Changed synfilters
 * Added synfilter **bothzl** with value **max -1**
 
 ### Changed goals

@@ -9,8 +9,6 @@
 * Goal *Open Forest Temple Boss Door* was added
 * Goal *Obtain 12 Different Heart Pieces* was added
 
-### Removed goals
-
 ### Goals changed
 
 **3 Swords, Tunics, Boots, and Shields**

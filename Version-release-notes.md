@@ -1,4 +1,4 @@
-## v10.3 (proposed, 2023-07-25)
+## v10.3 (proposed, 2023-07-26)
 
 ### Added goals
 * Goal *Fill 20 Item Inventory Slots* was added
@@ -9,26 +9,28 @@
 * Goal *Open Forest Temple Boss Door* was added
 * Goal *Obtain 12 Different Heart Pieces* was added
 
-### Changed synfilters
-* Added synfilter **bothzl** with value **max -1**
+### Removed goals
 
-### Changed goals
+### Goals changed
 
 **3 Swords, Tunics, Boots, and Shields**
-* Changed **time** from **17.75** to **17.25**    
-* Added subtype **goldrupee** with value **0.5**  
+* Changed **time** from **17.75** to **17.25**
+* Added subtype **goldrupee** with value **0.5**
 
 **Beat the Spirit Temple**
-* Changed **skill** from **1** to **1.75**        
-* Changed **time** from **18.25** to **16.5**     
+* Changed **skill** from **1** to **1.75**
+* Changed **time** from **18.25** to **16.5**
 
 **10 Songs**
-* Changed **time** from **17.25** to **16.25**    
+* Changed **time** from **17.25** to **16.25**
 * Added type **dmc** with value **0.75**
-* Added type **forest** with value **1.5**        
+* Added type **forest** with value **1.5**
 * Changed subtype **child2** from **3** to **1.5**
 * Changed subtype **hearts3** from **1.5** to **0.75**
 * Changed subtype **hearts4** from **0.25** to **1**
+
+**7 Compasses**
+* Changed rowtype **ms** from **5** to **4**
 
 **9 Hearts (no duping)**
 * Added subtype **hovers** with value **1**
@@ -41,8 +43,8 @@
 
 **30 Different Skulltulas**
 * Added type **childreset** with value **1.25**
-* Removed subtype **childreset** (was **1.25**)
 * Added subtype **jabu** with value **3.75**
+* Removed subtype **childreset** (was **1.25**)
 * Changed rowtype **ms** from **4** to **0**
 
 **Two Fairy Spells**
@@ -70,6 +72,9 @@
 * Changed **time** from **13.75** to **13.25**
 * Changed subtype **skulls** from **2.5** to **3.75**
 
+**6 Compasses**
+* Changed rowtype **ms** from **3** to **2.5**
+
 **8 Hearts (no duping)**
 * Added subtype **hovers** with value **1**
 * Added subtype **poachers** with value **2.5**
@@ -88,8 +93,8 @@
 * Changed **skill** from **0** to **0.25**
 * Changed **time** from **13** to **13.25**
 * Changed subtype **hearts3** from **3** to **0.75**
-* Removed subtype **hearts4** (was **1**)
 * Changed subtype **skulls** from **100** to **0.5**
+* Removed subtype **hearts4** (was **1**)
 
 **3 Swords & 3 Shields**
 * Added subtype **goldrupee** with value **0.5**
@@ -145,6 +150,9 @@
 **Silver Gauntlets**
 * Changed rowtype **ms** from **1.5** to **0**
 
+**5 Compasses**
+* Changed rowtype **ms** from **2** to **1.5**
+
 **Double Magic**
 * Added type **endon** with value **-0.25**
 * Changed subtype **hearts3** from **1.5** to **0.75**
@@ -156,6 +164,9 @@
 **Defeat Amy (Green Poe)**
 * Changed **jp** from **エイミー撃破(緑のポウ)ｴ** to **エイミー撃破(緑のポウ)**
 
+**20 Different Skulltulas**
+* Changed rowtype **ms** from **2** to **0**
+
 **Open 2 Boss Key Doors**
 * Changed **jp** from **スカギの扉を2つ開ける** to **ボスカギの扉を2つ開ける**
 
@@ -165,6 +176,16 @@
 **7 Hearts (no duping)**
 * Added subtype **hovers** with value **1**
 * Added subtype **poachers** with value **2.5**
+
+**Defeat Barinade**
+* Changed rowtype **ms** from **2** to **1**
+
+**Beat Jabu-Jabu's Belly**
+* Changed **time** from **8.25** to **10**
+* Changed rowtype **ms** from **3** to **1**
+
+**Bronze Gauntlets**
+* Changed **time** from **8.5** to **6.5**
 
 **8 Songs**
 * Added type **dmc** with value **0.75**
@@ -182,8 +203,8 @@
 
 **7 Songs**
 * Added type **dmc** with value **0.75**
-* Changed subtype **hearts3** from **0.5** to **0.75**
 * Added subtype **forest** with value **0.75**
+* Changed subtype **hearts3** from **0.5** to **0.75**
 
 **Plant 5 Magic Beans**
 * Changed **skill** from **0.5** to **0**
@@ -195,6 +216,9 @@
 
 **All 5 Skulltulas in Forest Temple**
 * Changed subtype **skulls** from **2.5** to **3.75**
+
+**4 Compasses**
+* Changed rowtype **ms** from **0.75** to **0.5**
 
 **All 4 Lon Lon Ranch area Skulltulas**
 * Changed **skill** from **0.75** to **1.75**
@@ -210,14 +234,20 @@
 * Changed **time** from **6.25** to **6.75**
 * Added type **childchu** with value **0**
 
+**Defeat Big Octo**
+* Changed rowtype **ms** from **2** to **1**
+
 **Defeat Morpha**
 * Changed type **water** from **7** to **2**
 * Added subtype **bossdoor** with value **0.5**
 
 **Beat the Shadow Temple**
-* Removed type **deku** (was **2**)
 * Changed type **shadow** from **5** to **1**
+* Removed type **deku** (was **2**)
 * Changed rowtype **bottle** from **100** to **1**
+
+**15 Different Skulltulas**
+* Changed rowtype **ms** from **1.5** to **0**
 
 **All 4 Lost Woods area Skulltulas**
 * Removed type **saria** (was **0.25**)
@@ -248,8 +278,8 @@
 * Changed **time** from **4.75** to **5.75**
 
 **Defeat Bongo-Bongo**
-* Removed type **deku** (was **2**)
 * Changed type **shadow** from **5** to **1**
+* Removed type **deku** (was **2**)
 * Changed rowtype **bottle** from **100** to **0**
 
 **3 Swords & 3 Tunics**
@@ -272,8 +302,6 @@
 * Changed **skill** from **0** to **0.25**
 * Changed **time** from **0.25** to **1.5**
 * Added subtype **goldrupee** with value **0.5**
-
-
 
 ## v10.2 (2022-07-14)
 

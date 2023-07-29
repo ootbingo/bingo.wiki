@@ -1,12 +1,12 @@
-## v10.3 (proposed, 2023-07-26)
+## v10.3 (2023-07-29)
 
 ### Added goals
+* Goal *Obtain 4 Different Heart Containers* was added
 * Goal *Fill 20 Item Inventory Slots* was added
-* Goal *Obtain 4 Heart Containers* was added
-* Goal *Big Goron's Sword* was added
+* Goal *Biggoron's Sword* was added
 * Goal *Obtain 16 Different Heart Pieces* was added
-* Goal *Obtain 3 Heart Containers* was added
-* Goal *Open Forest Temple Boss Door* was added
+* Goal *Obtain 3 Different Heart Containers* was added
+* Goal *Open Forest Temple Boss Key Door* was added
 * Goal *Obtain 12 Different Heart Pieces* was added
 
 ### Goals changed
@@ -219,6 +219,7 @@
 * Changed rowtype **ms** from **0.75** to **0.5**
 
 **All 4 Lon Lon Ranch area Skulltulas**
+* Changed **jp** from **ロンロン牧場エリアの黄金のスタルチュラ4匹** to **ロンロン牧場エリアの黄金のスタルチュラ2匹**
 * Changed **skill** from **0.75** to **1.75**
 * Changed **time** from **5.75** to **6.75**
 * Changed subtype **jabu** from **2.75** to **3.75**

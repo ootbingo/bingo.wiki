@@ -19,7 +19,7 @@
 ### Frequency balancing & combine
 
 * Use the [balanced bingo](https://github.com/scaramangado/balanced-bingo) script to add weights for frequency balancing
-  to the **normal** goal list (short doesn't get balanced).
+  to the **normal** goal list (short doesn't get balanced). Note: if there are difficulty buckets with only 1 or 2 goals in them, they will effectively be ignored during balances. Temporarily move them to a closeby fuller bucket (and temporarily change the difficulty prop) for potential better results.
 * Combine the short and balanced normal goal lists into a **combined** goal list
   format (more info on goal list
   format [here](https://github.com/ootbingo/oot-bingo-generator/blob/main/doc/BALANCING.md#the-goal-list)).

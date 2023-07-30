@@ -33,6 +33,9 @@
 * Paste the combined goal list in the folder as `goal-list.js`.
 * In `api/available_versions`, add the new version to `versions` and set the `default_version` to the new version
   as well.
+* Check who all contributed to the new version, and add them to the `credits.html` page.
+* Put the new version number in `tracker-test.js`, and `bingo-popout.html`.
+* If there are new or renamed goals, update the tracker. Make sure all goal names are in `tracker-defaults.js` (EN and JP), and set the right regexes in `tracker-data.js`. Open `tracker-test.html` and check the console logs to verify that each goal matches the same regex for EN and JP (it may not be a problem if there are mismatches, but do look into them).
 * Make a pull request to the `develop` of the bingo repo and wait for it to be accepted.
 
 ### Update oot-bingo-lists package
@@ -46,6 +49,9 @@
 
 * Once the version is actually live, run the `printChangeLog` function from the `oot-bingo-lists` package to get the
   changelog and put it on the [bingo repo wiki](https://github.com/ootbingo/bingo/wiki/Version-release-notes).
+
+### BingoBot
+* Ask scaramanga to update the BingoBot so it gives out cards of the new version.
 
 ### Discord
 

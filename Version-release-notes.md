@@ -1,3 +1,101 @@
+## v10.3.1 (2023-08-05)
+
+### Goals changed
+
+**Open All 6 Gold Rupee Chests**
+* Removed subtype **child2** (was **1.25**)
+
+**Obtain 4 Different Heart Containers**
+* Changed **skill** from **0.75** to **0.5**
+* Changed **time** from **17.75** to **14.75**
+* Changed type **shadow** from **1** to **2.25**
+* Changed type **water** from **2** to **4.25**
+* Changed subtype **jabu** from **5.75** to **4.25**
+* Changed rowtype **ms** from **7.75** to **5.5**
+
+**Fill 20 Item Inventory Slots**
+* Added type **bothzl** with value **-2**
+* Added type **fountain** with value **2**
+* Added type **magic** with value **1.75**
+* Added type **poachers** with value **3.5**
+* Added type **spirit** with value **2**
+* Changed subtype **hovers** from **0.75** to **0.25**
+* Added subtype **meg** with value **4**
+* Removed subtype **bothzl** (was **-2**)
+* Removed subtype **magic** (was **1.75**)
+* Removed subtype **poachers** (was **2**)
+
+**Din's Fire**
+* Added type **child2** with value **2.5**
+* Added type **forest** with value **3**
+* Removed subtype **child2** (was **5.5**)
+
+**Obtain 3 Different Heart Containers**
+* Changed **time** from **12** to **10.5**
+* Changed type **shadow** from **1** to **2.25**
+* Changed subtype **water** from **2** to **4.25**
+* Changed rowtype **hookshot** from **100** to **0.5**
+
+**Open 5 Gold Rupee Chests**
+* Removed subtype **child2** (was **1.25**)
+
+**1 Skulltula from each Child Dungeon**
+* Added type **jabu** with value **2**
+* Removed subtype **jabu** (was **2**)
+
+**All 4 Skulltulas in Deku Tree**
+* Added subtype **childreset** with value **1.25**
+* Added subtype **jabu** with value **0.5**
+
+**7 Songs**
+* Removed subtype **child2** (was **2**)
+
+**Win Bombchu Bowling Prize**
+* Changed subtype **child2** from **3** to **1**
+
+**Water Medallion**
+* Changed **time** from **6.5** to **5.5**
+* Changed subtype **hovers** from **0.5** to **0.25**
+
+**Beat the Water Temple**
+* Changed **skill** from **0.25** to **0.5**
+* Changed **time** from **6.5** to **6.25**
+* Changed subtype **hovers** from **1** to **0.25**
+
+**Defeat Morpha**
+* Changed **skill** from **0.25** to **0**
+* Changed **time** from **5.75** to **4.5**
+* Changed type **water** from **2** to **4.5**
+* Changed subtype **hovers** from **1** to **0.25**
+
+**Beat the Shadow Temple**
+* Changed type **shadow** from **1** to **3.5**
+
+**Defeat Queen Gohma**
+* Changed **time** from **4.25** to **4**
+* Changed subtype **hovers** from **0.5** to **0.75**
+
+**Beat the Deku Tree**
+* Changed type **endon** from **-2** to **-1**
+* Changed subtype **hovers** from **0.5** to **0.75**
+
+**Defeat Bongo-Bongo**
+* Changed type **shadow** from **1** to **2.25**
+
+**Map & Compass in Deku Tree**
+* Changed **skill** from **0.25** to **0**
+* Changed **time** from **3.75** to **3.5**
+
+**Open 3 Gold Rupee Chests**
+* Removed subtype **child2** (was **0.5**)
+* Changed rowtype **ms** from **2** to **0**
+
+**5 Magic Beans**
+* Changed subtype **child2** from **3** to **1**
+
+**Defeat a Skull Kid**
+* Added subtype **saria** with value **0.25**
+
 ## v10.3 (2023-07-29)
 
 ### Added goals

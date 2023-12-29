@@ -33,7 +33,7 @@
 * Paste the combined goal list in the folder as `goal-list.js`.
 * In `api/available_versions`, add the new version to `versions` and set the `default_version` to the new version
   as well.
-* Check who all contributed to the new version, and add them to the `credits.html` page.
+* Update the `credits.html` page if new people worked on this version. For new major versions, add another paragraph.
 * If there are new or renamed goals, update the tracker. Make sure all goal names are in `tracker-defaults.js` (EN and JP), and set the right regexes in `tracker-data.js`. Open `tracker-test.html` and check the console logs to verify that each goal matches the same regex for EN and JP (it may not be a problem if there are mismatches, but do look into them).
 * Make a pull request to the `develop` of the bingo repo and wait for it to be accepted.
 

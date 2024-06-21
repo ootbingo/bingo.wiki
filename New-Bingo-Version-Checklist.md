@@ -2,51 +2,46 @@
 
 ### Convert to goal list
 
-* Make a copy of the Bingo sheet, add ` (archive)` to the name.
-* Protect the archive sheet against editing:
+* Make a copy of the [Bingo sheet](https://docs.google.com/spreadsheets/d/1qY9Hb4euiTxNGesjnxCrKUFrMAFPiQQwKIcacdpsmzI/edit?gid=166040247) (`File > Make copy`), and include the new version name and the word '(archive)', e.g. `Bingo Sheet v10.4 (archive)` 
+* Protect this archive sheet against editing:
     * `Data > Protected sheets and ranges >  Add a sheet or range > Sheet`
     * Select `Bingo Sheet`
     * Select `Show a warning when editing this range`. This does not prevent editing altogether, but shows a warning
       when someone tries to.
-* Rename the original sheet to new version name (e.g. `Bingo sheet v10.3`).
-* Take the **id** and **gid** of the original sheet from the url (`...spreadsheets/d/{id}/edit#gid={gid}`) and paste it
-  in the
-  following format to
-  get the **csv** url: `https://docs.google.com/spreadsheets/d/{id}/export?format=csv&id={id}&gid={gid}`.
+* Take the **id** and **gid** of the original Bingo sheet from the url (`...spreadsheets/d/{id}/edit#gid={gid}`) and paste it in the following format to get the **csv** url: `https://docs.google.com/spreadsheets/d/{id}/export?format=csv&id={id}&gid={gid}`.
 * Paste the **csv url** in the [bingo sheet converter](https://bingosync.com/convert) to get the `goal-list.json`.
-* Do the same for the **short goal list** sheet. Or if it didn't change, take the short goal list from the old version.
+* Do the same for the **short goal list** sheet if Short Bingo has changes. Otherwise, you can also take the short goal list from the previous version.
 
 ### Frequency balancing & combine
 
 * Use the [balanced bingo](https://github.com/scaramangado/balanced-bingo) script to add weights for frequency balancing
-  to the **normal** goal list (short doesn't get balanced). Note: if there are difficulty buckets with only 1 or 2 goals in them, they will effectively be ignored during balances. Temporarily move them to a closeby fuller bucket (and temporarily change the difficulty prop) for potential better results.
-* Combine the short and balanced normal goal lists into a **combined** goal list
-  format (more info on goal list
-  format [here](https://github.com/ootbingo/oot-bingo-generator/blob/main/doc/BALANCING.md#the-goal-list)).
-* Make sure the version number in the combined goal list is correct (it can appear in multiple places throughout).
+  to the **normal** goal list (short doesn't get balanced). Note: if there are difficulty buckets with only 1 or 2 goals in them, they will effectively be ignored during frequency balancing. Temporarily move them to a similar but fuller bucket (and temporarily change the difficulty prop) for potential better results.
+* Combine the short and balanced normal goal lists into a **combined** goal list format (more info on goal list format [here](https://github.com/ootbingo/oot-bingo-generator/blob/main/doc/BALANCING.md#the-goal-list)).
+* Make sure the version numbers in the combined goal list are correct (they can appear in multiple places throughout).
 
 ### Add to bingo repo
 
-* In your fork of this repo, add a directory with the name of the new version.
-* Copy `bingo.html` over from the previous version.
+* In your fork of this repo, add a directory for the new versions under `versions/[parent version]/` (e.g. `versions/v10/v10.3.1`).
 * Place the needed `generator.js` in the folder (can be copied from previous version if there are no changes).
 * Paste the combined goal list in the folder as `goal-list.js`.
-* In `api/available_versions`, add the new version to `versions` and set the `default_version` to the new version
+* In `api/v1/available_versions.json`, add the new version to `versions` and set the `default_version` to the new version
   as well.
-* Update the `credits.html` page if new people worked on this version. For new major versions, add another paragraph.
-* If there are new or renamed goals, update the tracker. Make sure all goal names are in `tracker-defaults.js` (EN and JP), and set the right regexes in `tracker-data.js`. Open `tracker-test.html` and check the console logs to verify that each goal matches the same regex for EN and JP (it may not be a problem if there are mismatches, but do look into them).
-* Make a pull request to the `develop` of the bingo repo and wait for it to be accepted.
+* If new people worked on this version, update the credits page by editing `lib/credits.js`. For new major versions, add another paragraph.
+* If there are new or renamed goals, update the tracker. Make sure all goal names are in `trackerDefaults.js`, and set the right regexes in `trackerData.js`.
+* Create a pull request to the `develop` branch of the [bingo repo](https://github.com/ootbingo/bingo)
 
 ### Update oot-bingo-lists package
 
-* Add the combined goal list as `src/bingoLists/{version number}.ts`.
+* In your fork of this repo, add the combined goal list as `src/bingoLists/{version number}.ts`.
 * In `src/index.ts`, import and add the list to `bingoListPerVersion` and update the `latestBingoVersion`.
 * Add the new version as a supported version to the README.
-* Update the package version in `package.json` and **publish** the package (`npm publish`).
+* Update the package version in `package.json`
+* Create a pull request to the `main` branch of the [oot bingo lists repo](https://github.com/ootbingo/oot-bingo-tools)
+* After accepting, the NPM package has to be published (xwillmarktheplace has credentials for this)
 
 ### Changelog
 
-* Once the version is actually live, run the `printChangeLog` function from the `oot-bingo-lists` package to get the
+* Run the `printChangeLog` function from the `oot-bingo-tools` package to get the
   changelog and put it on the [bingo repo wiki](https://github.com/ootbingo/bingo/wiki/Version-release-notes).
 
 ### BingoBot
@@ -54,11 +49,13 @@
 
 ### Discord
 
-* Announce the new version in #bingo, bingbros #announcement and possibly in ongoing Bingo tournament servers.
-* Update the #resources posts with new sheets and versions
+* Announce the new version in #bingo of the OoT Discord, #announcements of the BingBros server, and possibly in ongoing Bingo tournament servers.
+* Update the BingBros #resources posts with the archived Goal timings sheet (ask xwill)
 * Update the pinned resources post in #bingo
 
 ### Update bingo variations
-* Exploration bingo
-* Beginner bingo
-* 4x4 bingo
+Create pull requests or ask the repo owners:
+
+* [Exploration bingo](https://github.com/ootbingo/exploration-bingo)
+* [Beginner bingo](https://github.com/xwmtp/beginner-bingo)
+* [4x4 bingo](https://github.com/xwmtp/4x4-bingo)

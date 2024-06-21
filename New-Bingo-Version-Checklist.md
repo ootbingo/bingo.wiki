@@ -2,7 +2,7 @@
 
 ### Convert to goal list
 
-* Make a copy of the [Bingo sheet](https://docs.google.com/spreadsheets/d/1qY9Hb4euiTxNGesjnxCrKUFrMAFPiQQwKIcacdpsmzI/edit?gid=166040247) (`File > Make copy`), and include the new version name and the word '(archive)', e.g. `Bingo Sheet v10.4 (archive)` 
+* Make a copy of the [Bingo sheet](https://docs.google.com/spreadsheets/d/1qY9Hb4euiTxNGesjnxCrKUFrMAFPiQQwKIcacdpsmzI/edit?gid=166040247) (`File > Make copy`) and name it for example `Bingo Sheet v10.4 (archive)`
 * Protect this archive sheet against editing:
     * `Data > Protected sheets and ranges >  Add a sheet or range > Sheet`
     * Select `Bingo Sheet`

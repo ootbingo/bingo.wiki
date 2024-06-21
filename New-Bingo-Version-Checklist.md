@@ -42,7 +42,7 @@
 ### Changelog
 
 * Run the `printChangeLog` function from the `oot-bingo-tools` package to get the
-  changelog and put it on the [bingo repo wiki](https://github.com/ootbingo/bingo/wiki/Version-release-notes).
+  changelog and put it on the [bingo repo wiki](https://github.com/ootbingo/bingo/wiki/Version-release-notes). If goals have been renamed, you can put them under a separate 'Goals renamed' heading and remove them from the added and removed goals.
 
 ### BingoBot
 * Ask scaramanga to update the BingoBot so it gives out cards of the new version.

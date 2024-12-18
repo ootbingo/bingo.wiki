@@ -36,7 +36,7 @@
 * In `src/index.ts`, import and add the list to `bingoListPerVersion` and update the `latestBingoVersion`.
 * Add the new version as a supported version to the README.
 * Update the package version in `package.json`
-* Create a pull request to the `main` branch of the [oot bingo lists repo](https://github.com/ootbingo/oot-bingo-tools)
+* Create a pull request to the `main` branch of the [oot bingo lists repo](https://github.com/ootbingo/oot-bingo-lists)
 * After accepting, the NPM package has to be published (xwillmarktheplace has credentials for this)
 
 ### Changelog

@@ -51,7 +51,6 @@
 
 * Announce the new version in #bingo of the OoT Discord, #announcements of the BingBros server, and possibly in ongoing Bingo tournament servers.
 * Update the BingBros #resources posts with the archived Goal timings sheet (ask xwill)
-* Update the pinned resources post in #bingo
 
 ### Update bingo variations
 Create pull requests or ask the repo owners:

@@ -1226,7 +1226,7 @@
 **30 Deku Nuts**
 * Added subtype **skulls** with value **0.5**
 
-## v10.5 short (2024-12-xx)
+## v10.5 short (2024-12-27)
 
 ### Added goals
 * Goal *20 Different Skulltulas* was added

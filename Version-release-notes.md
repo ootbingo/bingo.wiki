@@ -1,4 +1,4 @@
-## v10.5 (2024-12-xx)
+## v10.5 (2024-12-27)
 
 ### Added goals
 * Goal *3 Swords* was added

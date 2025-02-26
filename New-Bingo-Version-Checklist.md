@@ -26,8 +26,9 @@
 * Paste the combined goal list in the folder as `goal-list.js`.
 * In `api/v1/available_versions.json`, add the new version to `versions` and set the `default_version` to the new version
   as well.
-* If new people worked on this version, update the credits page by editing `lib/credits.js`. For new major versions, add another paragraph.
+* If new people worked on this version, update the credits page by editing `lib/credits.js`. Only major versions are listed for simplicity.
 * If there are new or renamed goals, update the tracker. Make sure all goal names are in `trackerDefaults.js`, and set the right regexes in `trackerData.js`.
+* If there are new or renamed goals, add them to the localization files (like `en.js`, `en-short.js`, `ja.js`). For Japanese translations, contact someone from the JP community.
 * Create a pull request to the `develop` branch of the [bingo repo](https://github.com/ootbingo/bingo)
 
 ### Update oot-bingo-lists package

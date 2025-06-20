@@ -674,6 +674,13 @@ Timing and synergy changes in a few areas. No new goals.
 
 ## v10.5.1 short (2025-06-20)
 
+### TL;DR
+
+- Switched the order of the skill and selfsynergy synergy columns in the spreadsheet 
+- Added selfsynergy value 0 to goals which previously had it as empty
+- Added a few `endon` timing to goals
+- Other minor timing and synergy adjustments
+
 ### Changed goals
 
 **4 Compasses**

@@ -672,7 +672,7 @@ Timing and synergy changes in a few areas. No new goals.
 * Added type **chucojiro** with value **0**
 * Removed type **childchu** (was **0**)
 
-# v10.5.1 short (2025-06-20)
+## v10.5.1 short (2025-06-20)
 
 ### Changed goals
 

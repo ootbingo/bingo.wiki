@@ -1,3 +1,847 @@
+## v10.6 (2026-06-05)
+
+### TL;DR
+
+12 new goals are added based on survey results, with some existing goals renamed for consistency. 6 of the new goals are variations on existing goals. Many, many synergy changes are made in the spreadsheet here, see comments for explanations and green-colored cells for changes: https://docs.google.com/spreadsheets/d/1-CXsVCQdcf3PjWJYxGx1Izo2SIdM_1K312gLcu_rbCU
+
+Balance change summary:
+
+- Lava Leap changes. For goals in Fire Temple which benefit from this, reduce `timey` by 2min, increase `skill` by 0.5min. Overall this reduces the `time` by 1.5min. Fire Temple goals which just go to the boulder maze room ("Open All 6 Gold Rupee Chests", "All 5 Skulltulas in Fire Temple") reduce `timey` by 1.5min and increase `skill` by 0.5min
+- Master Sword (`ms`, child only) synergy for strong child goals are reduced (Hearts goals), and also negative values are allowed to account for goals which are faster as child due to no backtracking (Saria's Song, Soft Soil Skulltulas). Other `ms` changes throughout as well
+- Area synergies are fixed for goals which go out to Gerudo's Fortress as Adult and Child (`gfadult`, `gfchild`, `gfboth`), and new age-dependent area synergies are added for Lake Hylia (`lhadult`, `lhchild`, `lhboth`) and daytime-dependent area synergies for Lon Lon Ranch (`llrday`, `llrnight`, `llrboth`)
+- In general many synergies are tweaked to allow for generation on normal cards, by reducing synergy to `3.75` or less (this is the current `maxAllowedIndividualSynergy`). Some areas where this is especially prominent - Legit LACS, Boss Keys, Compasses, Bottle Slots
+- Many other miscellaneous timing and synergy changes
+
+
+### Added goals
+* Goal *Summon Pierre (Scarecrow) in 10 Different Spots* was added
+* Goal *Both Trips with Kaepora Gaebora (Owl)* was added
+* Goal *Ocarina of Time* was added
+* Goal *Fill the Oasis in Desert Colossus* was added
+* Goal *Both Zora's Fountain HPs* was added
+* Goal *2 Different Lake Hylia HPs* was added
+* Goal *Both Hyrule Field HPs* was added
+* Goal *7 Different Soft Soil Skulltulas* was added
+* Goal *5 Different Soft Soil Skulltulas* was added
+* Goal *Clear 9 Silver Rupee Rooms* was added
+* Goal *Clear 6 Silver Rupee Rooms* was added
+* Goal *Defeat 7 Different Stalfos* was added
+ 
+### Renamed goals
+* Goal *All 5 Lake Hylia Skulltulas* was removed, Goal *All 5 Lake Hylia area Skulltulas* was added
+* Goal *Get Bombchu chest in Spirit Temple* was removed, Goal *Open Bombchu chest in Spirit Temple* was added
+* Goal *3 Lake Hylia Skulltulas* was removed, Goal *3 Lake Hylia area Skulltulas* was added
+* Goal *2 Skulltulas in Lon Lon Ranch* was removed, Goal *2 Lon Lon Ranch area Skulltulas* was added
+
+### Changed goals
+
+**Clear 10 Silver Rupee Rooms**
+* Changed type **gfadult** from **1.5** to **2.5**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed subtype **compass** from **4** to **3.75**
+
+**Fill 20 Item Inventory Slots**
+* Changed type **bottleslot** from **4.5** to **3.75**
+* Changed type **deku** from **2.5** to **2**
+* Changed type **firearrow** from **4** to **3.75**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+* Removed type **zfadult** (was **2**)
+* Removed type **zfchild** (was **2**)
+* Changed subtype **compass** from **4** to **3**
+* Added subtype **zfadult** with value **2**
+* Added subtype **zfboth** with value **-2**
+* Added subtype **zfchild** with value **2**
+
+**9 Hearts (no duping)**
+* Changed rowtype **ms** from **4** to **2**
+
+**1 Unused Small Key in each Adult Dungeon**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Added type **lhadult** with value **1**
+* Added type **lhboth** with value **-1**
+* Added type **lhchild** with value **1**
+* Changed subtype **bosskey** from **4** to **3.75**
+* Changed subtype **songs5** from **4.5** to **2.75**
+
+**Defeat 10 Different Stalfos**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+* Changed subtype **compass** from **4** to **3.5**
+
+**Open 3 Boss Key Doors**
+* Removed type **aganon** (was **3**)
+* Removed type **bganon** (was **-2.75**)
+* Removed type **cganon** (was **2.75**)
+* Removed type **fire** (was **0.5**)
+* Removed type **forest** (was **3**)
+* Removed type **gtg** (was **1**)
+* Removed type **meg** (was **1**)
+* Removed type **morpha** (was **1**)
+* Removed type **water** (was **2**)
+* Added subtype **compass** with value **2**
+* Added subtype **map** with value **3**
+
+**Open All 6 Gold Rupee Chests**
+* Changed **skill** from **0.25** to **1**
+* Added subtype **gtunic** with value **0.25**
+* Changed rowtype **bottle** from **1** to **2**
+
+**3 Swords, Tunics, Boots, and Shields**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed type **irons** from **2** to **1**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **3.25** to **2.25**
+* Changed subtype **compass** from **4** to **3.75**
+* Changed subtype **map** from **6** to **3.75**
+
+**7 Maps**
+* Removed subtype **claimcheck** (was **6**)
+
+**All 3 Elemental Arrows**
+* Removed type **legitlacs** (was **100**)
+* Added subtype **legitlacs** with value **2.5**
+* Removed subtype **kd** (was **2**)
+
+**All 8 Skulltulas in Bottom of the Well & Shadow Temple**
+* Changed subtype **bossdoor** from **1.5** to **3**
+* Changed subtype **bosskey** from **3.5** to **3**
+
+**Both Rusty Switches in Spirit Temple**
+* Changed **skill** from **0.75** to **1.5**
+* Changed **time** from **16.75** to **16**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Removed type **lightarrow** (was **5**)
+* Changed subtype **gtunic** from **0.75** to **0.25**
+* Changed subtype **itemslots** from **4** to **3.75**
+* Added subtype **lightarrow** with value **2.5**
+* Removed subtype **poachers** (was **1.5**)
+* Changed rowtype **bottle** from **0** to **2**
+
+**Beat the Spirit Temple**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed type **legitlacs** from **100** to **2.5**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **6** to **2**
+
+**1 Skulltula from each Adult Dungeon**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Added type **lhadult** with value **1**
+* Added type **lhboth** with value **-1**
+* Added type **lhchild** with value **1**
+* Changed type **water** from **3** to **2**
+* Changed subtype **bosskey** from **4** to **3.75**
+* Changed subtype **songs5** from **4.5** to **2.75**
+
+**Obtain 4 Different Heart Containers**
+* Added type **barinade** with value **3**
+* Changed type **dc** from **3** to **2**
+* Changed type **deku** from **5** to **3**
+* Added type **lhadult** with value **1**
+* Added subtype **legitlacs** with value **2.5**
+* Changed rowtype **ms** from **5.5** to **4**
+
+**Two Fairy Spells**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed subtype **bottleslot** from **4** to **3.75**
+* Removed subtype **gtunic** (was **0.25**)
+
+**Beat Dodongo's Cavern & Fire Temple**
+* Changed **skill** from **0.75** to **1.5**
+* Changed **time** from **15.5** to **14.75**
+* Changed type **dc** from **3** to **2**
+* Changed type **endon** from **-1** to **-0.5**
+* Changed subtype **itemslots** from **4** to **3.75**
+* Changed subtype **lightarrow** from **3.25** to **1**
+* Changed rowtype **ms** from **5** to **6.5**
+
+**Defeat Twinrova**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed type **legitlacs** from **100** to **2.5**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **6** to **2**
+
+**All 9 Soft Soil Skulltulas**
+* Changed **time** from **14.5** to **16.5**
+* Changed type **selfsynergy** from **-2** to **0**
+* Changed type **spirit** from **1** to **2**
+* Removed type **zfchild** (was **1**)
+* Added subtype **zfchild** with value **1**
+* Removed subtype **gfadult** (was **0.25**)
+* Removed subtype **gfboth** (was **-0.25**)
+* Changed rowtype **ms** from **0** to **-2**
+
+**5 Top Row Songs**
+* Changed **time** from **14.25** to **15.25**
+* Added type **llrday** with value **3.5**
+* Removed type **lonlon** (was **3.5**)
+
+**Beat Jabu-Jabu's Belly & Water Temple**
+* Added type **barinade** with value **3**
+* Added type **lhadult** with value **1**
+* Removed type **hpttg** (was **4.5**)
+
+**All 5 Skulltulas in Water Temple**
+* Added type **lhadult** with value **1**
+* Added type **poachers** with value **3.5**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **bosskey** from **3.75** to **2**
+* Added subtype **chuczl** with value **1.5**
+* Changed subtype **irons** from **1** to **0.5**
+* Removed subtype **poachers** (was **2**)
+
+**Map & Compass in Spirit Temple**
+* Changed type **gfadult** from **3** to **2.5**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Removed type **gtg** (was **1**)
+
+**All 8 Skulltulas in Ice Cavern & Spirit Temple**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+
+**Clear 8 Silver Rupee Rooms**
+* Changed type **gfadult** from **1.5** to **2.5**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed type **silverrupee** from **14** to **15**
+* Changed subtype **compass** from **4** to **3.75**
+* Added subtype **spiritzl** with value **2**
+
+**Goron Bracelet**
+* Changed rowtype **ms** from **0** to **-2**
+
+**Quiver (50)**
+* Changed type **gfadult** from **3** to **2.5**
+* Removed type **quiver** (was **1**)
+* Added subtype **quiver** with value **1**
+
+**All 5 Skulltulas in Shadow Temple**
+* Changed subtype **bossdoor** from **1.5** to **3**
+* Changed subtype **bosskey** from **3.5** to **3**
+
+**Defeat 4 Different Iron Knuckles**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **7.25** to **3**
+
+**Open the Final Door of Spirit Trial**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+
+**3 Shields & 3 Boots**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed type **irons** from **2** to **1**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **compass** from **4** to **3.75**
+* Changed subtype **map** from **6** to **3.75**
+* Changed rowtype **ms** from **5.5** to **6.5**
+
+**Defeat Meg (Purple Poe)**
+* Changed rowtype **ms** from **6** to **8**
+
+**Obtain all 5 Small Keys in Shadow Temple**
+* Changed subtype **bossdoor** from **1.5** to **3**
+* Changed subtype **bosskey** from **3.5** to **3**
+
+**8 Hearts (no duping)**
+* Changed rowtype **ms** from **3.25** to **1.5**
+
+**Nayru's Love**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed subtype **bottleslot** from **4** to **3.75**
+
+**Fire Medallion**
+* Changed **skill** from **0.5** to **1.25**
+* Changed **time** from **12.25** to **11**
+* Changed subtype **aganon** from **2.5** to **1**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **itemslots** from **4** to **3.75**
+* Changed subtype **lightarrow** from **2** to **1**
+* Changed rowtype **hookshot** from **0.5** to **1.75**
+* Changed rowtype **ms** from **4.75** to **6.75**
+
+**Free all 9 Gorons in Fire Temple**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **gtunic** from **0.75** to **0.5**
+* Changed subtype **itemslots** from **4** to **3.75**
+
+**Open the Final Door of Shadow Trial**
+* Changed **skill** from **0.75** to **1.5**
+* Changed **time** from **12.25** to **12.5**
+* Removed type **lightarrow** (was **5**)
+* Changed subtype **gtunic** from **0.75** to **0.25**
+* Changed subtype **itemslots** from **4** to **3.75**
+* Added subtype **lightarrow** with value **2.5**
+* Removed subtype **poachers** (was **2.5**)
+* Changed rowtype **hookshot** from **1** to **2.5**
+* Changed rowtype **ms** from **5** to **5.5**
+
+**3 Swords & 3 Shields**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **3** to **2**
+
+**3 Shields & 3 Tunics**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **3.25** to **2.25**
+* Changed subtype **map** from **4.5** to **3.5**
+
+**Frog's HP**
+* Changed subtype **hearts3** from **4** to **3**
+
+**Beat the Fire Temple**
+* Changed **skill** from **0.5** to **1.25**
+* Changed **time** from **11.25** to **10.5**
+* Changed type **endon** from **-1** to **-0.5**
+* Changed subtype **aganon** from **2** to **1**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **itemslots** from **4** to **3.75**
+* Changed subtype **lightarrow** from **3.25** to **1**
+* Changed rowtype **hookshot** from **0.25** to **1.75**
+* Changed rowtype **ms** from **4** to **5.5**
+
+**Open the Final Door of Water Trial**
+* Changed **skill** from **0.5** to **1.25**
+* Changed **time** from **11.5** to **11.75**
+* Removed type **lightarrow** (was **5**)
+* Changed subtype **gtunic** from **0.75** to **0.25**
+* Changed subtype **itemslots** from **4** to **3.75**
+* Added subtype **lightarrow** with value **2.5**
+* Removed subtype **poachers** (was **2.5**)
+* Changed rowtype **hookshot** from **0.5** to **2**
+* Changed rowtype **ms** from **5** to **5.5**
+
+**Obtain 16 Different Heart Pieces**
+* Added type **lhadult** with value **1**
+* Added type **lhboth** with value **-1**
+* Added type **lhchild** with value **1**
+
+**Light Arrows**
+* Added type **inclacs** with value **100**
+* Removed type **legitlacs** (was **100**)
+* Added subtype **legitlacs** with value **2.5**
+
+**Saria's Song**
+* Changed rowtype **ms** from **0** to **-1**
+
+**5 Zora area HPs**
+* Changed type **irons** from **2** to **1**
+
+**All 4 Wasteland/ Colossus area Skulltulas**
+* Added type **gfadult** with value **2.5**
+* Added type **gfboth** with value **-2.5**
+* Removed subtype **gfadult** (was **0.25**)
+* Removed subtype **gfboth** (was **-0.25**)
+
+**8 Different Unused Keys in Gerudo Training Grounds**
+* Changed type **gfadult** from **3** to **2.5**
+
+**Beat the Deku Tree & Forest Temple**
+* Added type **cganon** with value **1.75**
+* Changed type **deku** from **5** to **3**
+* Removed subtype **cganon** (was **1.75**)
+* Removed subtype **czl** (was **1.25**)
+
+**Open Forest Temple Boss Key Door**
+* Changed type **claimcheck** from **10** to **5**
+* Added subtype **bossdoor** with value **3**
+* Changed subtype **bosskey** from **4.25** to **3**
+* Changed rowtype **ms** from **3** to **1**
+
+**Defeat Volvagia**
+* Changed **skill** from **0.5** to **1.25**
+* Changed **time** from **10.75** to **10**
+* Changed subtype **aganon** from **1** to **0.25**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **hearts3** from **3.5** to **2.5**
+* Changed subtype **itemslots** from **4** to **3.75**
+* Changed subtype **lightarrow** from **2.75** to **1**
+* Changed rowtype **bottle** from **1.5** to **2**
+* Changed rowtype **hookshot** from **0.25** to **1.75**
+* Changed rowtype **ms** from **4.25** to **5.75**
+
+**All 5 Skulltulas in Fire Temple**
+* Changed **skill** from **0.5** to **1.25**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **gtunic** from **0.75** to **0.25**
+* Changed subtype **itemslots** from **1** to **2**
+
+**Blue Gauntlets**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **3** to **2**
+
+**Spirit Temple Boss Key**
+* Changed type **gfadult** from **3** to **2.5**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed subtype **aganon** from **1** to **0.5**
+* Added subtype **bossdoor** with value **3**
+* Changed subtype **bosskey** from **6** to **3.5**
+
+**All 5 Skulltulas in Spirit Temple**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+
+**6 Maps**
+* Removed subtype **claimcheck** (was **3**)
+
+**Obtain 3 Different Heart Containers**
+* Added type **barinade** with value **3**
+* Changed type **dc** from **3** to **2**
+* Changed type **deku** from **5** to **3**
+* Added type **lhadult** with value **1**
+* Changed subtype **compass** from **4** to **3.5**
+* Added subtype **legitlacs** with value **2.5**
+* Changed subtype **map** from **4** to **3.5**
+* Changed rowtype **ms** from **4** to **2.5**
+
+**Farore's Wind**
+* Removed subtype **gtunic** (was **0.25**)
+
+**7 Different Unused Keys in Gerudo Training Grounds**
+* Changed type **gfadult** from **3** to **2.5**
+
+**Forest Temple Boss Key**
+* Removed type **gfadult** (was **1**)
+* Removed type **gtg** (was **1**)
+* Added subtype **bossdoor** with value **1.5**
+* Changed subtype **bosskey** from **4.25** to **3**
+* Changed rowtype **ms** from **3** to **1**
+
+**Defeat both Flare Dancers**
+* Changed **skill** from **0.25** to **1**
+* Changed **time** from **10** to **9.25**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **gtunic** from **0.75** to **0.25**
+* Changed subtype **itemslots** from **4** to **3.25**
+* Changed rowtype **bottle** from **1.5** to **2**
+* Changed rowtype **hookshot** from **0.25** to **1.75**
+* Changed rowtype **ms** from **3.25** to **4.75**
+
+**3 Tunics & 3 Boots**
+* Changed type **irons** from **2** to **1**
+
+**Double Defense**
+* Removed subtype **gtunic** (was **0.25**)
+
+**4 Bottles of Milk**
+* Changed type **bottleslot** from **100** to **3.75**
+* Added type **llrday** with value **3.5**
+* Removed type **lonlon** (was **3.5**)
+* Removed subtype **childreset** (was **1**)
+
+**6 Different Unused Keys in Gerudo Training Grounds**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+* Removed type **quiver** (was **0.75**)
+* Added subtype **quiver** with value **0.75**
+
+**Win Bombchu Bowling Prize**
+* Changed type **dc** from **3** to **2**
+* Changed type **kd** from **3** to **2**
+* Removed type **gfchild** (was **1**)
+
+**Beat Jabu-Jabu's Belly**
+* Added type **barinade** with value **3**
+* Removed type **hpttg** (was **4.5**)
+* Changed subtype **hearts3** from **4** to **3**
+
+**Defeat Amy (Green Poe)**
+* Removed type **gfadult** (was **3**)
+* Removed type **gtg** (was **1**)
+
+**Defeat Nabooru-Knuckle**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed subtype **bosskey** from **6** to **2**
+
+**Open the Final Door of Forest Trial**
+* Added type **childreset** with value **1.25**
+* Changed type **deku** from **5** to **3**
+* Removed type **aganon** (was **3**)
+* Removed type **bganon** (was **-2.75**)
+* Removed type **dmcchild** (was **0.75**)
+* Changed subtype **bosskey** from **1** to **2**
+* Added subtype **compass** with value **2**
+* Changed subtype **firearrow** from **4** to **3**
+* Added subtype **map** with value **2**
+* Removed subtype **poachers** (was **1**)
+
+**Open 2 Boss Key Doors**
+* Changed type **shadowzl** from **2** to **1**
+* Removed type **aganon** (was **3**)
+* Removed type **bganon** (was **-2.75**)
+* Removed type **cganon** (was **2.75**)
+* Removed type **fire** (was **0.5**)
+* Removed type **gtg** (was **0.5**)
+* Removed type **morpha** (was **1**)
+* Removed type **water** (was **2**)
+* Added subtype **compass** with value **2**
+* Added subtype **map** with value **3**
+
+**3 Shields**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **3** to **2**
+
+**3 Swords & 3 Boots**
+* Changed type **irons** from **2** to **1**
+
+**7 Hearts (no duping)**
+* Changed rowtype **ms** from **2.5** to **1**
+
+**Fire Arrows**
+* Added type **lhadult** with value **1**
+* Removed type **water** (was **1.5**)
+
+**All 4 Lon Lon Ranch area Skulltulas**
+* Added type **llrnight** with value **2**
+* Removed type **lonlon** (was **1.75**)
+* Removed subtype **childreset** (was **1**)
+
+**Defeat Barinade**
+* Added type **barinade** with value **3**
+* Removed type **hpttg** (was **4.5**)
+* Changed subtype **hearts3** from **4** to **3**
+
+**Obtain all 8 Small Keys in Fire Temple**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **gtunic** from **0.75** to **0.5**
+
+**Megaton Hammer**
+* Changed **skill** from **0.25** to **1**
+* Changed **time** from **8.5** to **8**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **gtunic** from **0.75** to **0.25**
+* Changed subtype **itemslots** from **4** to **3.75**
+* Changed rowtype **bottle** from **1.5** to **2**
+* Changed rowtype **hookshot** from **0.25** to **1.75**
+* Changed rowtype **ms** from **2.5** to **3.75**
+
+**Shadow Temple Boss Key**
+* Changed subtype **bossdoor** from **1.5** to **3**
+* Changed subtype **bosskey** from **4.25** to **3.5**
+* Changed rowtype **ms** from **2.25** to **4.25**
+
+**Mirror Shield**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Removed type **gtg** (was **1.5**)
+* Changed subtype **bosskey** from **3** to **2**
+
+**1 Skulltula from each Child Dungeon**
+* Changed subtype **compass** from **4** to **3.5**
+* Changed subtype **map** from **4** to **3.5**
+
+**3 Boss Keys**
+* Removed type **aganon** (was **3**)
+* Removed type **bganon** (was **-2.75**)
+* Removed type **cganon** (was **2.75**)
+* Changed subtype **map** from **4** to **3**
+* Removed subtype **claimcheck** (was **1**)
+
+**3 Boots**
+* Changed type **irons** from **2** to **1**
+* Changed rowtype **ms** from **3** to **4**
+
+**All 4 Gerudo Valley area Skulltulas**
+* Changed type **gfadult** from **2** to **2.5**
+* Changed type **gfchild** from **2** to **2.5**
+
+**5 Unused Keys in Gerudo Training Grounds**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+* Removed subtype **longshot** (was **1.5**)
+
+**All 4 Skulltulas in Deku Tree**
+* Changed type **deku** from **3** to **2**
+
+**Map & Compass in Jabu-Jabu**
+* Removed type **hpttg** (was **4.5**)
+
+**Map & Compass in Fire Temple**
+* Changed **skill** from **0** to **0.75**
+* Changed **time** from **7.25** to **7**
+* Added subtype **bossdoor** with value **1**
+* Changed subtype **gtunic** from **0.75** to **0.25**
+* Changed rowtype **bottle** from **1.5** to **2**
+* Changed rowtype **hookshot** from **0.25** to **1.75**
+* Changed rowtype **ms** from **2.75** to **3.75**
+
+**3 Skulltulas in Water Temple**
+* Added type **lhadult** with value **1**
+* Added subtype **bossdoor** with value **1**
+* Added subtype **bosskey** with value **1**
+* Changed subtype **irons** from **1** to **0.5**
+
+**Desert Colossus HP**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed subtype **bosskey** from **3** to **2**
+
+**Silver Gauntlets**
+* Changed type **gfadult** from **3** to **2.5**
+* Added type **gfboth** with value **-2.5**
+* Added type **gfchild** with value **2.5**
+* Changed subtype **bosskey** from **3** to **2**
+
+**Open the Final Door of Light Trial**
+* Removed type **bganon** (was **-1.75**)
+* Removed type **cganon** (was **1.75**)
+* Changed subtype **bosskey** from **2.5** to **2**
+* Changed rowtype **ms** from **2.25** to **4.25**
+
+**Open 50 Rupee chest in Wasteland**
+* Changed subtype **kd** from **2** to **0.5**
+* Removed subtype **gfadult** (was **0.25**)
+* Removed subtype **gfboth** (was **-0.25**)
+
+**Forest Medallion**
+* Changed type **pg** from **4** to **2.25**
+* Removed type **gfadult** (was **2**)
+* Added subtype **gfadult** with value **2**
+
+**Defeat Dark Link**
+* Added type **lhadult** with value **1**
+* Added subtype **bossdoor** with value **1**
+* Added subtype **bosskey** with value **1**
+* Changed rowtype **ms** from **7** to **5**
+
+**Longshot**
+* Added type **lhadult** with value **1**
+* Added subtype **bossdoor** with value **1**
+* Added subtype **bosskey** with value **1**
+* Changed rowtype **ms** from **7** to **5**
+
+**Bronze Gauntlets**
+* Added subtype **bosskey** with value **2**
+
+**Open the Final Door of Fire Trial**
+* Changed subtype **bosskey** from **3.5** to **2**
+* Changed subtype **gtunic** from **0.75** to **0.5**
+
+**6 Hearts**
+* Changed rowtype **ms** from **1.75** to **0.5**
+
+**Obtain 12 Different Heart Pieces**
+* Added type **lhadult** with value **1**
+* Added type **lhboth** with value **-1**
+* Added type **lhchild** with value **1**
+
+**Epona's Song**
+* Added type **llrday** with value **3.5**
+* Removed type **lonlon** (was **3.5**)
+* Removed subtype **childreset** (was **1**)
+
+**37th Heart Piece (Child Fortress)**
+* Changed subtype **kd** from **2** to **0.5**
+* Removed subtype **gfadult** (was **0.25**)
+* Removed subtype **gfboth** (was **-0.25**)
+
+**4 Unused Keys in Gerudo Training Grounds**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+* Removed subtype **longshot** (was **0.75**)
+
+**Boomerang**
+* Removed type **hpttg** (was **4.5**)
+
+**4 Unused Keys in Forest Temple**
+* Changed rowtype **ms** from **3** to **2**
+
+**Map & Compass in Water Temple**
+* Added type **lhadult** with value **1**
+* Added type **lhboth** with value **-1**
+* Added type **lhchild** with value **1**
+* Changed type **water** from **3** to **2**
+* Added subtype **bossdoor** with value **1**
+
+**Beat the Water Temple**
+* Added type **lhadult** with value **1**
+* Added subtype **bossdoor** with value **2**
+
+**Beat the Shadow Temple**
+* Removed type **legitlacs** (was **100**)
+* Added subtype **legitlacs** with value **2.5**
+* Changed rowtype **ms** from **10** to **5**
+
+**Requiem of Spirit**
+* Changed rowtype **ms** from **0.5** to **0**
+
+**500 Rupees**
+* Changed rowtype **ms** from **7** to **10**
+
+**3 Unused Keys in Gerudo Training Grounds**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+
+**Plant bean in Death Mountain Crater**
+* Changed rowtype **ms** from **0** to **-2**
+
+**Water Temple Boss Key**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+* Removed type **water** (was **1**)
+* Changed subtype **bosskey** from **4.25** to **3.5**
+* Added subtype **longshot** with value **1**
+
+**Water Medallion**
+* Added type **lhadult** with value **1**
+* Removed type **gfadult** (was **2**)
+* Added subtype **bossdoor** with value **2**
+* Added subtype **gfadult** with value **2**
+* Changed subtype **hpttg** from **4.5** to **2.75**
+* Changed subtype **sariattg** from **4.5** to **2.75**
+
+**Golden Gauntlets**
+* Changed subtype **bosskey** from **2.5** to **2**
+* Changed rowtype **ms** from **0** to **2**
+
+**2 Boss Keys**
+* Changed type **shadowzl** from **2** to **1**
+* Removed type **aganon** (was **3**)
+* Removed type **bganon** (was **-2.75**)
+* Removed type **cganon** (was **2.75**)
+* Removed subtype **claimcheck** (was **1**)
+
+**Clear 4 Silver Rupee Rooms**
+* Changed type **shadow** from **1** to **5**
+
+**Fill all 4 Bottle Slots**
+* Changed type **bottleslot** from **4.5** to **3.75**
+
+**All 3 Kokiri Forest area Skulltulas**
+* Removed type **deku** (was **0.25**)
+
+**Bullet Bag (40)**
+* Changed type **deku** from **3** to **2**
+* Removed subtype **cganon** (was **1**)
+* Removed subtype **czl** (was **1**)
+
+**Milk**
+* Added type **llrday** with value **3.5**
+* Removed type **lonlon** (was **3.5**)
+* Changed subtype **bottleslot** from **4.5** to **3.75**
+* Removed subtype **childreset** (was **1**)
+
+**Ice Arrows**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+* Changed subtype **kd** from **2** to **0.5**
+
+**Iron Boots**
+* Changed type **irons** from **2** to **1**
+
+**Defeat a White Wolfos**
+* Changed type **gfadult** from **3** to **2.5**
+* Changed type **gfboth** from **-3** to **-2.5**
+* Changed type **gfchild** from **3** to **2.5**
+* Changed type **irons** from **1.5** to **0.75**
+
+**Beat the Deku Tree**
+* Added type **cganon** with value **1.75**
+* Changed type **deku** from **5** to **3**
+* Removed subtype **cganon** (was **1.75**)
+* Removed subtype **czl** (was **1.25**)
+
+**Beat Dodongo's Cavern**
+* Changed type **dc** from **3** to **2**
+
+**Defeat Morpha**
+* Added type **lhadult** with value **1**
+* Changed subtype **bossdoor** from **0.5** to **2**
+
+**Defeat Bongo-Bongo**
+* Removed type **legitlacs** (was **100**)
+* Added subtype **legitlacs** with value **2.5**
+* Changed rowtype **ms** from **10** to **5**
+
+**Giant's Wallet**
+* Changed rowtype **ms** from **6** to **10**
+
+**7 Different Bottled Contents**
+* Changed **skill** from **0** to **0.75**
+* Changed **time** from **3.5** to **4.5**
+* Changed type **bottleslot** from **4.5** to **3.75**
+
+**Ruto's Letter**
+* Changed subtype **bottleslot** from **4.5** to **3.75**
+
+**Fairy Slingshot**
+* Changed type **deku** from **2.5** to **2**
+* Removed subtype **cganon** (was **1**)
+* Removed subtype **czl** (was **0.5**)
+
+**Map & Compass in Deku Tree**
+* Changed type **deku** from **3** to **2**
+* Removed subtype **cganon** (was **1**)
+* Removed subtype **czl** (was **0.5**)
+
+**Defeat Queen Gohma**
+* Added type **cganon** with value **1.25**
+* Changed type **deku** from **5** to **3**
+* Removed subtype **cganon** (was **1.25**)
+* Removed subtype **czl** (was **1**)
+
+**Silver Scale**
+* Changed subtype **bottleslot** from **4** to **3**
+
+**Defeat King Dodongo**
+* Changed type **dc** from **3** to **2**
+
+**Fire Temple Boss Key**
+* Added subtype **bossdoor** with value **1**
+* Removed subtype **gtunic** (was **0.25**)
+
+**Ganon's Castle Boss Key**
+* Changed subtype **bosskey** from **4.25** to **3.25**
+* Changed rowtype **ms** from **0** to **2**
+
+**5 Hearts**
+* Changed rowtype **ms** from **1** to **0**
+
+**Lon Lon Ranch HP**
+* Added type **llrboth** with value **-1**
+* Added type **llrday** with value **1**
+* Added type **llrnight** with value **1**
+* Removed type **lonlon** (was **1.75**)
+
+**Bolero of Fire**
+* Removed subtype **gtunic** (was **0.25**)
+
+**Bomb Bag (30)**
+* Removed type **bbprize** (was **1.5**)
+* Added subtype **bbprize** with value **1.5**
+
+**Defeat a Skull Kid**
+* Removed type **forest** (was **0.25**)
+
 ## v10.5.1 (2025-06-20)
 
 ### TL;DR

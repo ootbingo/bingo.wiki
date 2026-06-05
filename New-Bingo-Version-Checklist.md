@@ -21,6 +21,7 @@
 
 ### Add to bingo repo
 
+* Make sure your fork is up to date with this repo's `develop`-branch.
 * In your fork of this repo, add a directory for the new versions under `versions/[parent version]/` (e.g. `versions/v10/v10.3.1`).
 * Place the needed `generator.js` in the folder (can be copied from previous version if there are no changes).
 * Paste the combined goal list in the folder as `goal-list.js`.

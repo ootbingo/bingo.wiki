@@ -2,7 +2,7 @@
 
 ### TL;DR
 
-12 new goals are added based on survey results, with some existing goals renamed for consistency. 6 of the new goals are variations on existing goals. Many, many synergy changes are made in the spreadsheet here, see comments for explanations and green-colored cells for changes: https://docs.google.com/spreadsheets/d/1-CXsVCQdcf3PjWJYxGx1Izo2SIdM_1K312gLcu_rbCU
+12 new goals are added based on survey results, with some existing goals renamed for consistency. 5 of the new goals are variations on existing goals. Many, many synergy changes are made in the spreadsheet here, see comments for explanations and green-colored cells for changes: https://docs.google.com/spreadsheets/d/1-CXsVCQdcf3PjWJYxGx1Izo2SIdM_1K312gLcu_rbCU
 
 Balance change summary:
 
